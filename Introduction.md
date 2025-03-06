@@ -29,7 +29,7 @@ Logical expressions in $\text{Alvin}$ can be described thus:
 
 Note again that there is only one unary logical operator, `not`. Mathematical expressions, when evaluated in a logical expression, return `#f` if their output is 0 and `#t` otherwise. Comparison expressions, of course, return `#t` and `#f` by nature.
 
-## Variables & Literals
+##Literals & Variables 
 
 ### Literals
 
