@@ -65,5 +65,3 @@ Variable binding is done through the use of `set` and `update`. The grammars:
 ```
 
 `set` is used for variable declaration; `update` is used to modify a variable that has already been declared. Using `set` to reassign a previously declared variable will work, but for readability purposes it is typically better to use `update`. Both `set` and `update` evaluate `<value>` before binding it to `<variable>`; therefore in the expression `(set i (+ 2 3))`, `i` is bound to 5, not `(+ 2 3)`. We shall discuss `set` further in the section on functions.
-
-##### N.B. - The `KEYWORDS` list can be displayed in an interactive interpreter session with the command `keywords`.
