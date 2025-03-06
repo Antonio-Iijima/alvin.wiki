@@ -2,7 +2,7 @@
 
 ### Mathematical Operations
 
-The most basic operations one can perform in $\text{Alvin}$ are mathematical. Most operators are functionally identical to their $\text{Lisp}$ counterparts, with the additions of `++` (unary increment), `%` (modulus), `**` (exponentiation), and `//` (integer division). A basic grammar for these expresisons would be as follows:
+The most basic operations one can perform in $\text{Alvin}$ are mathematical. Most operators are functionally identical to their $\text{Lisp}$ counterparts, with the additions of `++` (unary increment), `%` (modulus), `**` (exponentiation), and `//` (integer division). A basic grammar for these expresssions would be as follows:
 
 ```
 <math-expr> ::= (<binary> | <unary>)
@@ -29,7 +29,7 @@ Logical expressions in $\text{Alvin}$ can be described thus:
 
 Note again that there is only one unary logical operator, `not`. Mathematical expressions, when evaluated in a logical expression, return `#f` if their output is 0 and `#t` otherwise. Comparison expressions, of course, return `#t` and `#f` by nature.
 
-##Literals & Variables 
+## Literals & Variables 
 
 ### Literals
 
