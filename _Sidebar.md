@@ -2,5 +2,6 @@ Contents
 - [[Home]]
 - [[Basic Functions]]
 - [[Control Structures & Special Forms]]
-- [[Functions]]
+- [[Functions Implementation]]
 - [[Metaprogramming]]
+- [[Bugs]]
