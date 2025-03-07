@@ -1,3 +1,4 @@
 Contents
-- [[Introduction]]
+- [[Home]]
+- [[Basic Functions]]
 - [[Control Structures & Special Forms]]
