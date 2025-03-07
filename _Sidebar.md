@@ -3,3 +3,4 @@ Contents
 - [[Basic Functions]]
 - [[Control Structures & Special Forms]]
 - [[Functions]]
+- [[Metaprogramming]]
