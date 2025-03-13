@@ -1,1 +1,1 @@
-Feel free to push $\text{Alvin}$ to the extremes, and send me any bugs you find!
+Feel free to push Alvin to the extremes, and send me any bugs you find!
